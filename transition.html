@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    background-color: gray;
+    gap: 30px;
+    padding: 0%;
+    font-size: 50px;
+}
+.box1{
+    background-color: aqua;
+    height: 200px;
+    width: 180px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    transition: all 2s ease ;
+    
+}
+.box1:hover{
+    color: white;
+        background-color: rgb(12, 12, 12);
+        height: 250px;
+    width: 200px;
+transform: scale(1.1); }
+.box2{
+    background-color: rgb(122, 112, 18);
+    height: 200px;
+    width: 180px;
+    border-radius: 10px;
+display: flex;
+    justify-content: center;
+    text-align: center; 
+transition: all 2s ease ; }
+
+    .box2:hover{
+        color: white;
+        background-color: rgb(5, 5, 4);
+        height: 250px;
+    width: 200px;
+transform: scale(1.1); }
+
+.box3{
+    background-color: rgb(175, 30, 37);
+    height: 200px;
+    width: 180px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    transition: all 2s ease ;
+  }
+.box3:hover{
+    transform: scale(1.1);
+    color: white;
+        background-color: rgb(10, 10, 10);
+        height: 250px;
+    width: 200px; }
+
+    </style>
+</head>
+<body>
+    <div class="box1">Box1</div>
+    <div class="box2">Box2</div>
+    <div class="box3">Box3</div>
+</body>
+</html>
